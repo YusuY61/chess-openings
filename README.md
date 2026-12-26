@@ -27,6 +27,6 @@ The two scripts in `data_preparation` show how we made the CSV. You don't have t
 
 ## Data
 
-The CSV has 12,642,762 games in 20 columns. We replaced the player names with numbers, and the `Site` column has each game's Lichess address. `Script.R` keeps 1,211,965 of these games.
+The CSV has 12,642,762 games in 20 columns. We replaced the player names with numbers, but the games are not anonymous: the `Site` column has each game's Lichess address, and the page there shows who played. `Script.R` keeps 1,211,965 of these games.
 
 The games come from the [Lichess standard chess games dataset](https://huggingface.co/datasets/Lichess/standard-chess-games/tree/de4e636eddf568a9394cc01fb0b9e1da04a6babf) (revision `de4e636`), which Lichess shares under CC0.
